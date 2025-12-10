@@ -1,23 +1,16 @@
-import logo from './logo.svg';
+import React from 'react';
+import ProductCatalog from './components/ProductCatalog';
+import UserForm from './components/UserForm';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <ProductCatalog />
+      <div style={{ maxWidth: '800px', margin: '40px auto', padding: '0 20px' }}>
+        <h2>Форма користувача</h2>
+        <UserForm />
+      </div>
     </div>
   );
 }
